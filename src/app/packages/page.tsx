@@ -79,8 +79,8 @@ const PACKAGES: PackageData[] = [
       am: "Full wedding planning"
     },
     price: {
-      en: "Starting from 120,000 Birr",
-      am: "ከ 120,000 ብር ጀምሮ"
+      en: "Starting from 100,000 Birr",
+      am: "ከ 100,000 ብር ጀምሮ"
     },
     features: {
       am: [
