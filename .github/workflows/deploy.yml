@@ -1,0 +1,24 @@
+name: Deploy Vow Planner to eg-server
+
+on:
+  push:
+    branches: [ main ]
+
+jobs:
+  deploy:
+    name: Auto Deploy
+    runs-on: self-hosted
+
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Sync Updated Code to Server Directory
+        run: |
+          rsync -av --exclude='.env' --exclude='node_modules' --exclude='.git' ./ /home/eg/vow-planner/
+
+      - name: Build & Restart Docker Containers
+        run: |
+          cd /home/eg/vow-planner
+          docker compose up -d --build
+          docker image prune -f
