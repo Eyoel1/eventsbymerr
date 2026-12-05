@@ -23,8 +23,8 @@ const PACKAGES: PackageData[] = [
       am: "Exclusive"
     },
     price: {
-      en: "Starting from 150,000 Birr",
-      am: "ከ 150,000 ብር ጀምሮ"
+      en: "Starting from 120,000 Birr",
+      am: "ከ 120,000 ብር ጀምሮ"
     },
     features: {
       am: [
@@ -79,8 +79,8 @@ const PACKAGES: PackageData[] = [
       am: "Full wedding planning"
     },
     price: {
-      en: "Starting from 120,000 Birr",
-      am: "ከ 120,000 ብር ጀምሮ"
+      en: "Starting from 90,000 Birr",
+      am: "ከ 90,000 ብር ጀምሮ"
     },
     features: {
       am: [
@@ -123,8 +123,8 @@ const PACKAGES: PackageData[] = [
       am: "Wedding day Coordination"
     },
     price: {
-      en: "Starting from 80,000 Birr",
-      am: "ከ 80,000 ብር ጀምሮ"
+      en: "Starting from 50,000 Birr",
+      am: "ከ 50,000 ብር ጀምሮ"
     },
     features: {
       am: [
