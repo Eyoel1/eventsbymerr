@@ -10,7 +10,6 @@ interface PackageData {
   id: string;
   num: string;
   title: { en: string; am: string };
-  price: { en: string; am: string };
   features: { en: string[]; am: string[] };
 }
 
@@ -21,10 +20,6 @@ const PACKAGES: PackageData[] = [
     title: {
       en: "Exclusive",
       am: "Exclusive"
-    },
-    price: {
-      en: "Starting from 120,000 Birr",
-      am: "ከ 120,000 ብር ጀምሮ"
     },
     features: {
       am: [
@@ -78,10 +73,6 @@ const PACKAGES: PackageData[] = [
       en: "Full wedding planning",
       am: "Full wedding planning"
     },
-    price: {
-      en: "Starting from 90,000 Birr",
-      am: "ከ 90,000 ብር ጀምሮ"
-    },
     features: {
       am: [
         "በWedding Day Coordination ፓኬጅ ውስጥ የተካተቱ ሁሉም አገልግሎቶች",
@@ -121,10 +112,6 @@ const PACKAGES: PackageData[] = [
     title: {
       en: "Wedding day Coordination",
       am: "Wedding day Coordination"
-    },
-    price: {
-      en: "Starting from 50,000 Birr",
-      am: "ከ 50,000 ብር ጀምሮ"
     },
     features: {
       am: [
@@ -238,14 +225,6 @@ export default function PackagesPage() {
                       </li>
                     ))}
                   </ul>
-                </div>
-
-                {/* Shining Luxury Price at Bottom */}
-                <div className={styles.cardPriceBottom}>
-                  <div className={styles.shimmerEffect} />
-                  <span className={styles.priceSparkle}>✦</span>
-                  <span className={styles.packagePriceText}>{pkg.price[lang]}</span>
-                  <span className={styles.priceSparkle}>✦</span>
                 </div>
               </div>
             );
